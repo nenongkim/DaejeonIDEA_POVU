@@ -1,6 +1,12 @@
 # 비어있는 대여소를 채우는 시민참여형 마일리지 앱 - 채워탔슈
 
-**🏆 2026 대전교통공사 시민체감 교통 아이디어 공모전 우수상**
+### 🏆 2026 대전교통공사 시민체감 교통 아이디어 공모전 우수상
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![타슈 Open API](https://img.shields.io/badge/타슈_Open_API-00A86B?style=flat-square)
 
 | ① 부족 대여소 확인 | ② 주행 중 반납 추천 | ③ 마일리지 적립 |
 | :---: | :---: | :---: |
@@ -15,7 +21,9 @@
 | 공모전 | 대전지역 대학생과 함께하는 시민체감 교통 아이디어 공모전 |
 | 주최 | 대전교통공사 |
 | 팀명 | POVU |
+| 수상 | **우수상** |
 | 참여 인원 | 2명 |
+| 담당 역할 | 문제 정의·연구 배경 조사, 부족 대여소 선정 기준 설계, 발표자료 제작 |
 | 작업 기간 | 2026.11 ~ 2026.12 |
 
 ## 연구 배경
